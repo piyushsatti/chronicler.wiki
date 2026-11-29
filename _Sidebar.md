@@ -1,0 +1,9 @@
+- [Home](Home)
+- [Architecture](Architecture)
+- [Running it](Running-it)
+- Systems
+  - [api](System-api)
+  - [web](System-web)
+  - [discord](System-discord)
+  - [agent](System-agent)
+  - [operations](System-operations)
